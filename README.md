@@ -31,8 +31,6 @@ Connecting can create and select `gamelist_xbox360.csv` from title-ID folders di
 
 Use the Destination tab to list title folders, view their sizes and selected-size totals, copy them back to the PC, or permanently delete them after confirmation. A title-ID folder may also contain saves, DLC, and updates.
 
-The configured Peer Pressure dashboard is marked **DO NOT DELETE MAIN DASHBOARD**. Deletion is blocked if the dashboard configuration cannot be verified or the selected folder contains or belongs to the dashboard directory. This protection currently requires the Peer Pressure configuration on `Hdd1`. Always review selections before deleting.
-
 Copies are downloaded before replacing existing local folders; the previous folder is retained as a uniquely named `.grrrdog-backup` folder. Failed or cancelled downloads may leave a `.partial` folder. File sizes are checked, but contents are not verified.
 
 ## Settings and limitations
